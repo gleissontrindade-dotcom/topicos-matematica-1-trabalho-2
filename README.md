@@ -1,7 +1,7 @@
 # ∫ Integração, derivação numérica e equações diferenciais em Python
 
 **Tópicos de Matemática I** · Licenciatura em Ciência de Dados (pós-laboral) · Iscte · 2026/27
-2.º trabalho de grupo — *Cálculo numérico* · Nota: a aguardar
+2.º trabalho de grupo — *Cálculo numérico* · **Nota: 20/20**
 
 ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54)
 ![NumPy](https://img.shields.io/badge/numpy-013243?style=flat&logo=numpy&logoColor=white)
